@@ -1,0 +1,11 @@
+{
+  "name": "Bazzone Market",
+  "description": "Bazzone Market - Удобный современный маркетплейс овощей, фруктов и продуктов в Бишкеке. Доставка, объявления как в Лалафо, кошелек MBank, истории, рилсы, прямые эфиры и AI-помощник.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
